@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicines - Life Care Medical</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div id="navbar"></div>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="page-header">
+            <h1>Our <span>Medicines</span></h1>
+            <p>Order genuine medicines and healthcare products online.</p>
+        </section>
+
+        <!-- SEARCH BAR -->
+        <section class="medicine-search">
+            <input type="text" id="searchInput" placeholder="🔍 Search medicines..." onkeyup="searchMedicine()">
+        </section>
+
+        <!-- CATEGORY FILTER -->
+        <section class="categories">
+            <button class="cat-btn active" onclick="filterCategory('all', this)">All</button>
+            <button class="cat-btn" onclick="filterCategory('tablet', this)">💊 Tablets</button>
+            <button class="cat-btn" onclick="filterCategory('syrup', this)">🧴 Syrups</button>
+            <button class="cat-btn" onclick="filterCategory('injection', this)">💉 Injections</button>
+            <button class="cat-btn" onclick="filterCategory('cream', this)">🧴 Creams</button>
+        </section>
+
+        <!-- MEDICINES GRID -->
+        <section class="medicines-section">
+            <div class="medicines-grid" id="medicinesGrid">
+
+                <div class="medicine-card" data-category="tablet">
+                    <div class="medicine-img">💊</div>
+                    <div class="medicine-info">
+                        <h3>Paracetamol 500mg</h3>
+                        <p>Fever & Pain relief</p>
+                        <div class="medicine-bottom">
+                            <span class="price">₹25</span>
+                            <button class="add-cart" onclick="addToCart('Paracetamol 500mg', 25)">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="medicine-card" data-category="tablet">
+                    <div class="medicine-img">💊</div>
+                    <div class="medicine-info">
+                        <h3>Amoxicillin 250mg</h3>
+                        <p>Antibiotic for infections</p>
+                        <div class="medicine-bottom">
+                            <span class="price">₹85</span>
+                            <button class="add-cart" onclick="addToCart('Amoxicillin 250mg', 85)">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="medicine-card" data-category="syrup">
+                    <div class="medicine-img">🧴</div>
+                    <div class="medicine-info">
+                        <h3>Cough Syrup 100ml</h3>
+                        <p>Relieves cough & cold</p>
+                        <div class="medicine-bottom">
+                            <span class="price">₹65</span>
+                            <button class="add-cart" onclick="addToCart('Cough Syrup 100ml', 65)">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="medicine-card" data-category="cream">
+                    <div class="medicine-img">🧴</div>
+                    <div class="medicine-info">
+                        <h3>Antiseptic Cream</h3>
+                        <p>For cuts & skin infections</p>
+                        <div class="medicine-bottom">
+                            <span class="price">₹45</span>
+                            <button class="add-cart" onclick="addToCart('Antiseptic Cream', 45)">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="medicine-card" data-category="injection">
+                    <div class="medicine-img">💉</div>
+                    <div class="medicine-info">
+                        <h3>Vitamin B12 Injection</h3>
+                        <p>Vitamin deficiency treatment</p>
+                        <div class="medicine-bottom">
+                            <span class="price">₹120</span>
+                            <button class="add-cart" onclick="addToCart('Vitamin B12 Injection', 120)">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="medicine-card" data-category="tablet">
+                    <div class="medicine-img">💊</div>
+                    <div class="medicine-info">
+                        <h3>Metformin 500mg</h3>
+                        <p>Diabetes management</p>
+                        <div class="medicine-bottom">
+                            <span class="price">₹55</span>
+                            <button class="add-cart" onclick="addToCart('Metformin 500mg', 55)">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/search.js"></script>
+
+</body>
+</html>

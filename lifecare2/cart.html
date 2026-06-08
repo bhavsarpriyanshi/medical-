@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Life Care Medical</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div id="navbar"></div>
+
+    <main>
+
+        <!-- PAGE HEADER -->
+        <section class="page-header">
+            <h1>Your <span>Cart</span></h1>
+            <p>Review your medicines before placing order.</p>
+        </section>
+
+        <!-- CART SECTION -->
+        <section class="cart-section">
+
+            <!-- Cart Items -->
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart">
+                    <span>🛒</span>
+                    <h3>Your cart is empty!</h3>
+                    <p>Add medicines from our medicines page.</p>
+                    <a href="medicines.html" class="btn-primary">Browse Medicines</a>
+                </div>
+            </div>
+
+            <!-- Order Summary -->
+            <div class="cart-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span>₹40</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="total">₹40</span>
+                </div>
+                <button class="btn-primary" style="width:100%; border:none; cursor:pointer; padding: 0.9rem;" onclick="placeOrder()">
+                    Place Order →
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+
+</body>
+</html>
