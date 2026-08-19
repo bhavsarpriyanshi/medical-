@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment - Life Care Medical</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="navbar"></div>
+
+    <main>
+
+        <section class="page-header">
+            <h1>Book an <span>Appointment</span></h1>
+            <p>Schedule your visit with our expert doctors.</p>
+        </section>
+
+        <section class="appointment-section">
+
+            <div class="appt-form-card">
+                <h3>Fill in your details</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" id="fname" placeholder="John">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" id="lname" placeholder="Doe">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+91 98765 43210">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="email" placeholder="you@email.com">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Department</label>
+                        <select id="dept">
+                            <option value="">Select Department</option>
+                            <option>General Medicine</option>
+                            <option>Cardiology</option>
+                            <option>Dental Care</option>
+                            <option>Neurology</option>
+                            <option>Maternity & Gynecology</option>
+                            <option>Orthopedics</option>
+                            <option>Ophthalmology</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Preferred Date</label>
+                        <input type="date" id="apptDate">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Message / Symptoms (optional)</label>
+                    <textarea id="message" placeholder="Briefly describe your concern..."></textarea>
+                </div>
+                <button class="btn-primary auth-btn" onclick="bookAppointment()">Confirm Appointment →</button>
+                <div id="apptMsg"></div>
+            </div>
+
+            <div class="appt-info-card">
+                <h3>Why Choose Us?</h3>
+                <div class="appt-point">
+                    <span>📅</span>
+                    <p>Available Mon–Sat, 8 AM to 8 PM</p>
+                </div>
+                <div class="appt-point">
+                    <span>🚨</span>
+                    <p>Emergency services available 24/7</p>
+                </div>
+                <div class="appt-point">
+                    <span>📲</span>
+                    <p>Confirmation via WhatsApp / SMS</p>
+                </div>
+                <div class="appt-point">
+                    <span>💳</span>
+                    <p>Cashless insurance accepted</p>
+                </div>
+                <div class="appt-point">
+                    <span>👨‍⚕️</span>
+                    <p>15+ expert doctors available</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/appointment.js"></script>
+
+</body>
+</html>
